@@ -1,0 +1,336 @@
+/* ===== Colors ===== */
+:root {
+  --bg: #faf7f2;
+  --card: #f3ece2;
+  --dark: #3e2723;
+  --accent: #b08a5a;
+  --grey: #7a716b;
+  --line: #ebe4da;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--bg);
+  color: var(--dark);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Mobile-first: the menu stays phone-width, centered on big screens */
+.container {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 16px 18px 24px;
+  background: var(--bg);
+  min-height: 100vh;
+}
+
+/* ===== Header ===== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.icon-btn {
+  position: relative;
+  display: flex;
+  color: var(--dark);
+  pointer-events: none; /* decorative, not clickable */
+  cursor: default;
+}
+
+.badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 10px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo {
+  text-align: center;
+  color: var(--dark);
+}
+
+.logo h1 {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  line-height: 1.2;
+}
+
+.logo p {
+  font-size: 8px;
+  letter-spacing: 2px;
+  color: var(--accent);
+}
+
+/* ===== Hero ===== */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--card);
+  border-radius: 16px;
+  padding: 20px 0 20px 20px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  position: relative;
+  min-height: 160px;
+}
+
+.hero-text {
+  position: relative;
+  z-index: 1;
+  max-width: 55%;
+}
+
+.hero-text h2 {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.hero-text h2 span {
+  color: var(--accent);
+}
+
+.hero-text p {
+  font-size: 12px;
+  margin: 10px 0;
+}
+
+.heart {
+  color: var(--dark);
+}
+
+/* Photo fills the right side of the card, fading into it on the left */
+.hero-img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 35%);
+  mask-image: linear-gradient(to right, transparent, #000 35%);
+}
+
+/* ===== Menu title ===== */
+.menu-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+
+.menu-title::before,
+.menu-title::after {
+  content: "";
+  width: 20px;
+  height: 1.5px;
+  background: var(--dark);
+}
+
+/* ===== Categories ===== */
+.category {
+  margin-bottom: 14px;
+}
+
+.category-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+.category-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--dark);
+}
+
+.category-name h3 {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.view-all {
+  font-size: 11px;
+  color: var(--grey);
+}
+
+.view-all span {
+  font-size: 18px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+/* ===== Items ===== */
+.item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.item img {
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.item-info {
+  flex: 1;
+}
+
+.item-info h4 {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.item-info p {
+  font-size: 11px;
+  color: var(--grey);
+  max-width: 160px;
+}
+
+.price {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* ===== Delivery banner ===== */
+.delivery {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--card);
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin-top: 10px;
+  color: var(--accent);
+}
+
+.delivery-text {
+  flex: 1;
+  color: var(--dark);
+}
+
+.delivery-text h4 {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.delivery-text p {
+  font-size: 11px;
+  color: var(--grey);
+}
+
+.arrow {
+  font-size: 22px;
+  color: var(--dark);
+}
+
+/* ===== Very small phones ===== */
+@media (max-width: 360px) {
+  .hero-text h2 { font-size: 20px; }
+  .item img { width: 52px; height: 52px; }
+  .item-info p { max-width: 120px; }
+}
+
+/* ===== Tablets / desktop: add a soft frame around the menu ===== */
+@media (min-width: 600px) {
+  body { background: #efe9e0; padding: 30px 0; }
+  .container {
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    min-height: auto;
+  }
+}
+
+/* ===== QR table card (qr.html) ===== */
+.qr-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: #efe9e0;
+}
+
+.qr-card {
+  width: 100%;
+  max-width: 340px;
+  background: var(--bg);
+  border-radius: 20px;
+  padding: 28px 24px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.qr-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-top: 20px;
+}
+
+.qr-title span {
+  color: var(--accent);
+}
+
+.qr-sub {
+  font-size: 12px;
+  color: var(--grey);
+  margin: 4px 0 18px;
+}
+
+.qr-img {
+  width: 100%;
+  max-width: 220px;
+  padding: 12px;
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+}
+
+.qr-link {
+  display: block;
+  margin-top: 14px;
+  font-size: 11px;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+/* Print just the card, no background or shadow */
+@media print {
+  .qr-page { background: none; }
+  .qr-card { box-shadow: none; border: 1px solid var(--line); }
+}

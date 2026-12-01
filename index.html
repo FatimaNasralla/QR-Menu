@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brew Co. | Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+      <!-- Decorative only (not clickable) -->
+      <span class="icon-btn" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/>
+        </svg>
+      </span>
+
+      <div class="logo">
+        <svg width="30" height="24" viewBox="0 0 30 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <path d="M5 8h16v6a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6V8z"/>
+          <path d="M21 10h2a3 3 0 0 1 0 6h-2"/>
+          <path d="M11 2c0 2 2 2 2 4"/>
+          <line x1="3" y1="23" x2="25" y2="23"/>
+        </svg>
+        <h1>BREW CO.</h1>
+        <p>COFFEE &amp; MORE</p>
+      </div>
+
+      <!-- Decorative only (not clickable) -->
+      <span class="icon-btn cart" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/>
+          <path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.6L21 8H6"/>
+        </svg>
+        <span class="badge">0</span>
+      </span>
+    </header>
+
+    <!-- ===== HERO BANNER ===== -->
+    <section class="hero">
+      <div class="hero-text">
+        <h2>Good Coffee,<br><span>Good Day.</span></h2>
+        <p>Made with love, just for you.</p>
+        <svg class="heart" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21.2l8.8-8.8a5.5 5.5 0 0 0 0-7.8z"/>
+        </svg>
+      </div>
+      <img src="images/hero.jpg" alt="Cup of latte" class="hero-img">
+    </section>
+
+    <!-- ===== MENU TITLE ===== -->
+    <h2 class="menu-title">MENU</h2>
+
+    <!-- ===== CATEGORY: COFFEE ===== -->
+    <section class="category">
+      <div class="category-header">
+        <div class="category-name">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <path d="M3 9h14v5a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V9z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/><line x1="2" y1="22" x2="20" y2="22"/>
+          </svg>
+          <h3>COFFEE</h3>
+        </div>
+        <a href="#" class="view-all">View all <span>&rsaquo;</span></a>
+      </div>
+
+      <div class="item">
+        <img src="images/latte.jpg" alt="Latte">
+        <div class="item-info">
+          <h4>Latte</h4>
+          <p>Smooth espresso with steamed milk.</p>
+        </div>
+        <span class="price">$3.50</span>
+      </div>
+
+      <div class="item">
+        <img src="images/iced-coffee.jpg" alt="Iced Coffee">
+        <div class="item-info">
+          <h4>Iced Coffee</h4>
+          <p>Chilled coffee over ice.</p>
+        </div>
+        <span class="price">$2.90</span>
+      </div>
+
+      <div class="item">
+        <img src="images/americano.jpg" alt="Americano">
+        <div class="item-info">
+          <h4>Americano</h4>
+          <p>Espresso with hot water.</p>
+        </div>
+        <span class="price">$2.50</span>
+      </div>
+    </section>
+
+    <!-- ===== CATEGORY: NON-COFFEE ===== -->
+    <section class="category">
+      <div class="category-header">
+        <div class="category-name">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 7h12l-1.5 14h-9L6 7z"/><path d="M5 4h14v3H5z"/><line x1="7" y1="12" x2="17" y2="12"/>
+          </svg>
+          <h3>NON-COFFEE</h3>
+        </div>
+        <a href="#" class="view-all">View all <span>&rsaquo;</span></a>
+      </div>
+
+      <div class="item">
+        <img src="images/matcha.jpg" alt="Matcha Latte">
+        <div class="item-info">
+          <h4>Matcha Latte</h4>
+          <p>Smooth matcha with steamed milk.</p>
+        </div>
+        <span class="price">$3.90</span>
+      </div>
+    </section>
+
+    <!-- ===== CATEGORY: PASTRIES ===== -->
+    <section class="category">
+      <div class="category-header">
+        <div class="category-name">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 18L12 5l9 13H3z"/><line x1="3" y1="21" x2="21" y2="21"/><line x1="8" y1="13" x2="16" y2="13"/>
+          </svg>
+          <h3>PASTRIES</h3>
+        </div>
+        <a href="#" class="view-all">View all <span>&rsaquo;</span></a>
+      </div>
+
+      <div class="item">
+        <img src="images/cookie.jpg" alt="Chocolate Cookie">
+        <div class="item-info">
+          <h4>Chocolate Cookie</h4>
+          <p>Classic cookie with chocolate chips.</p>
+        </div>
+        <span class="price">$1.80</span>
+      </div>
+    </section>
+
+    <!-- ===== DELIVERY BANNER ===== -->
+    <a href="#" class="delivery">
+      <svg width="40" height="30" viewBox="0 0 40 30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="8" cy="23" r="4"/><circle cx="31" cy="23" r="4"/>
+        <path d="M12 23h15l3-9h-6l-3 5H8"/><rect x="4" y="9" width="11" height="8" rx="1"/>
+        <path d="M27 14l-2-7h4"/>
+      </svg>
+      <div class="delivery-text">
+        <h4>We deliver to you!</h4>
+        <p>Fast &amp; fresh to your door.</p>
+      </div>
+      <span class="arrow">&rsaquo;</span>
+    </a>
+
+  </div>
+</body>
+</html>
